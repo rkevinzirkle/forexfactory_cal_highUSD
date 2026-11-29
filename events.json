@@ -108,5 +108,20 @@
   "title": "Bank Holiday",
   "date": "2026-11-26T08:00:00-05:00",
   "impact": "Holiday"
+ },
+ {
+  "title": "Average Hourly Earnings m/m",
+  "date": "2026-12-04T08:30:00-05:00",
+  "impact": "High"
+ },
+ {
+  "title": "Non-Farm Employment Change",
+  "date": "2026-12-04T08:30:00-05:00",
+  "impact": "High"
+ },
+ {
+  "title": "Unemployment Rate",
+  "date": "2026-12-04T08:30:00-05:00",
+  "impact": "High"
  }
 ]
