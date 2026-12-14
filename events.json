@@ -138,5 +138,25 @@
   "title": "Core CPI y/y",
   "date": "2026-12-10T08:30:00-05:00",
   "impact": "High"
+ },
+ {
+  "title": "Core PPI m/m",
+  "date": "2026-12-15T08:30:00-05:00",
+  "impact": "High"
+ },
+ {
+  "title": "PPI m/m",
+  "date": "2026-12-15T08:30:00-05:00",
+  "impact": "High"
+ },
+ {
+  "title": "Core Retail Sales m/m",
+  "date": "2026-12-16T08:30:00-05:00",
+  "impact": "High"
+ },
+ {
+  "title": "Retail Sales m/m",
+  "date": "2026-12-16T08:30:00-05:00",
+  "impact": "High"
  }
 ]
